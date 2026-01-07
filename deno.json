@@ -1,0 +1,5 @@
+{
+  "tasks": {
+    "start": "deno -A --env-file main.ts"
+  }
+}
